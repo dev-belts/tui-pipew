@@ -53,7 +53,7 @@ export const ErrorScreen: React.FC<ErrorScreenProps> = ({ message }) => {
 
       {/* Header */}
       <Box borderStyle="double" borderColor="red" paddingX={4} paddingY={0} marginBottom={1}>
-        <Text bold color="red">  tui-pipew  —  Houston, temos um problema  </Text>
+        <Text bold color="red">  @dev-belts/tui-pipew  —  Houston, temos um problema  </Text>
       </Box>
 
       {/* Face + punchline */}

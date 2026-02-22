@@ -1,15 +1,24 @@
 {
-  "name": "tui-pipew",
+  "name": "@dev-belts/tui-pipew",
   "version": "0.1.0",
   "description": "TUI minimalista para gerenciar dispositivos de áudio PipeWire",
   "type": "module",
+  "files": [
+    "dist",
+    "bin",
+    "README.md"
+  ],
   "bin": {
     "pipew": "bin/pipew"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "scripts": {
     "start": "tsx src/index.tsx",
     "dev": "tsx src/index.tsx",
-    "build": "tsc"
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "ink": "^4.4.1",

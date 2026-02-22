@@ -12,7 +12,7 @@ fi
 # Cria o symlink global via npm link
 npm link
 
-NPM_BIN="$(npm bin -g 2>/dev/null || npm prefix -g)/bin"
+NPM_BIN="$(npm prefix -g)/bin"
 
 echo ""
 echo "✔  Instalado! Você pode usar:"
@@ -27,5 +27,6 @@ if ! echo "$PATH" | tr ':' '\n' | grep -qx "$NPM_BIN"; then
   echo ""
   echo "   No ~/.bashrc ou ~/.zshrc:"
   echo "     export PATH=\"\$PATH:$NPM_BIN\""
+  echo ""
   echo ""
 fi

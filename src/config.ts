@@ -11,7 +11,7 @@ export interface Config {
 
 // ─── Paths ────────────────────────────────────────────────────────────────────
 
-const CONFIG_DIR  = join(homedir(), ".config", "tui-pipew");
+const CONFIG_DIR  = join(homedir(), ".config", "dev-belts", "tui-pipew");
 const CONFIG_FILE = join(CONFIG_DIR, "config.json");
 
 // ─── IO ───────────────────────────────────────────────────────────────────────
