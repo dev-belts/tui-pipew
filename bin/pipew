@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Resolve the real path of this script (follows npm link symlinks)
+REAL="$(realpath "${BASH_SOURCE[0]}")"
+ROOT="$(dirname "$(dirname "$REAL")")"
+exec "$ROOT/node_modules/.bin/tsx" "$ROOT/src/index.tsx" "$@"

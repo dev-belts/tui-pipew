@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "description": "TUI minimalista para gerenciar dispositivos de áudio PipeWire",
   "type": "module",
+  "bin": {
+    "pipew": "bin/pipew"
+  },
   "scripts": {
     "start": "tsx src/index.tsx",
     "dev": "tsx src/index.tsx",
